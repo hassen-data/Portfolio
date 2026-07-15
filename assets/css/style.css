@@ -367,8 +367,10 @@ img {
 /* Social Buttons */
 
 .social-buttons {
-    display: flex;      /* Align buttons horizontally */
-    gap: 10px;          /* Space between the buttons */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
 }
 
 .social-buttons .btn {
@@ -378,6 +380,7 @@ img {
     padding: 8px 15px;
     border-radius: 5px;
     transition: opacity 0.3s;
+    text-align: center;
 }
 
 .social-buttons .linkedin {
@@ -386,6 +389,10 @@ img {
 
 .social-buttons .github {
     background-color: #333;     /* GitHub dark */
+}
+
+.social-buttons .github-project {
+    background-color: #1f6feb;
 }
 
 .social-buttons .btn:hover {
