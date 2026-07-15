@@ -347,6 +347,20 @@ img {
     max-width: 60%;
 }
 
+.role-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    margin-bottom: 14px;
+    border-radius: 999px;
+    color: var(--skin-color);
+    background: var(--bg-black-100);
+    border: 1px solid var(--bg-black-50);
+    font-size: 14px;
+    font-weight: 600;
+}
+
 /* link navaigation */
 
 
@@ -409,9 +423,47 @@ h3 .my-profession
 }
 .home-info p
 {
-    margin-bottom: 70px;
+    margin-bottom: 28px;
     font-size: 20px;
     color: var(--text-black-700);
+}
+
+.hero-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 0 0 30px;
+}
+
+.highlight-item {
+    min-height: 84px;
+    padding: 14px;
+    border-radius: 10px;
+    background: var(--bg-black-100);
+    border: 1px solid var(--bg-black-50);
+}
+
+.highlight-item strong,
+.highlight-item span {
+    display: block;
+}
+
+.highlight-item strong {
+    color: var(--text-black-900);
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.highlight-item span {
+    color: var(--text-black-700);
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.secondary-btn {
+    background: var(--bg-black-100);
+    color: var(--text-black-900);
+    border: 1px solid var(--bg-black-50);
 }
 .home .home-img {
     flex: 0 0 40%;
@@ -1373,6 +1425,15 @@ padding-bottom: 50px;
     .home-info p {
         font-size: 16px;
         margin-bottom: 28px;
+    }
+
+    .hero-highlights {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .highlight-item {
+        min-height: 0;
     }
 
     .home-info .btn {

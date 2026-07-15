@@ -3,10 +3,10 @@
 if (window.Typed) {
     var typed = new Typed(".typing", {
         strings: [
-            "BI Developer",
-            "Data Analyst",
-            "Data Engineer",
-            "Business Analyst"
+            "business decisions",
+            "Power BI dashboards",
+            "clean KPI reporting",
+            "reliable data models"
         ],
         typeSpeed: 60,
         backSpeed: 45,
@@ -73,6 +73,17 @@ document.querySelector(".logo a").addEventListener("click", function(e) {
     e.preventDefault();
     showSection(this); // scroll/show the home section
     updateNav(this);   // update nav highlighting
+});
+
+document.querySelectorAll(".section-link").forEach(link => {
+    link.addEventListener("click", function(e) {
+        e.preventDefault();
+        showSection(this);
+        updateNav(this);
+        if (window.innerWidth < 1200 && aside.classList.contains("open")) {
+            asideSectionTogglerBtn();
+        }
+    });
 });
 
 // Hire-me button
